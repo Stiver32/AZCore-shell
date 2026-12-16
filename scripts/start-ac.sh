@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Load shared AzerothCore paths/settings
 source "$HOME/scripts/ac-config.sh" 
