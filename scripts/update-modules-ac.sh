@@ -4,12 +4,12 @@ source "$HOME/scripts/ac-config.sh"
 
 cd "$AC_CODE_DIR/modules" || exit 1
 
-# loop through ever folder in current directory
+# loop through every folder in current directory
 for module in */; do 
     echo "Checking module: $module"
     cd "$module" || exit 1 
 
-    if[-d ".git"]; then
+    if [[ -d ".git" ]]; then
         git pull
     else 
         echo "Skipping $module . Not a Git repo"
