@@ -24,7 +24,7 @@ scripts/
   update-source-ac.sh   pull AzerothCore source
   update-modules-ac.sh  pull all modules
   rebuild-ac.sh         compile and install
-  maintenance-ac.sh     stop, update, rebuild, start
+  maintenance-ac.sh     update source and modules - then rebuild
   start-ac.sh / stop-ac.sh / restart-ac.sh
   status-ac.sh / logs-ac.sh
 
