@@ -1,8 +1,9 @@
 #!/bin/bash
+set -euo pipefail
 
 source "$HOME/scripts/ac-config.sh"
 
-cd "$AC_CODE_DIR/modules" || exit 1
+cd "$AC_CODE_DIR/modules" || exit 1 
 
 # loop through every folder in current directory
 for module in */; do 

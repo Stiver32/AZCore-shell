@@ -21,4 +21,6 @@ cmake ../ \
 make -j"$BUILD_CORES"
 
 # Install compiled binaries
+"$HOME/scripts/stop-ac.sh"
 make install
+"$HOME/scripts/start-ac.sh"
