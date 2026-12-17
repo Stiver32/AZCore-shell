@@ -30,8 +30,6 @@ scripts/
 
 docs/
   architecture.md
-
-Status.cs               server status API
 ```
 
 Monitoring, backups and network config live in
