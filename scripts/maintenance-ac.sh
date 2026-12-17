@@ -1,5 +1,5 @@
 #!/bin/bash
-
+set -euo pipefail
 # Load shared AzerothCore paths/settings
 source "$HOME/scripts/ac-config.sh" 
 
@@ -23,4 +23,4 @@ echo "Rebuilding AzerothCore..."
 echo "Starting AzerothCore services..."
 "$HOME/scripts/start-ac.sh"
 
-echo "Maintenance completed."w
+echo "Maintenance completed."
