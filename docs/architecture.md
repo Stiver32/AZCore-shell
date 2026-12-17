@@ -1,6 +1,3 @@
-### docs/architecture.md
-
-```md
 # Architecture
 
 ## Design
